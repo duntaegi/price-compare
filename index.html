@@ -113,12 +113,12 @@ button,a{touch-action:manipulation}
 .tab .bdg{display:inline-block;min-width:18px;padding:0 5px;margin-left:4px;border-radius:99px;background:#e5484d;color:#fff;font-size:11px;font-weight:700;line-height:18px}
 .vwrap{position:relative;width:100%}
 .vwrap img{display:block;width:100%;height:auto}
-.pin{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#e5484d;color:#fff;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;pointer-events:none;box-sizing:border-box}
+.pin{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#e5484d;color:#fff;border:1px solid #fff;box-shadow:0 1px 2px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;font-size:6px;font-weight:800;pointer-events:none;box-sizing:border-box;opacity:.5}
 .vhint{font-size:12px;color:#5d6761;padding:6px 12px;background:#fff8e6;border-bottom:1px solid #f0e2b8}
 .lf{position:relative}
 .lf .lfcnt{position:absolute;top:8px;right:8px;background:#e5484d;color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px}
 .lfmini{position:relative}
-.lfmini .pin{width:16px;height:16px;margin:-8px 0 0 -8px;border-width:2px;font-size:9px}
+.lfmini .pin{width:6px;height:6px;margin:-3px 0 0 -3px;border-width:1px;font-size:0}
 .shop-sec{margin-bottom:14px}
 .shop-sec h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15px;margin:14px 2px 8px}
 .shop-sec h3 span{font-size:12px;color:var(--sub);font-weight:500;text-align:right}
@@ -161,7 +161,7 @@ button,a{touch-action:manipulation}
 </div>
 
 <script>
-const APP_VER='v17'; /* sw.js의 VERSION(pricecompare-vN)과 같이 올릴 것 */
+const APP_VER='v18'; /* sw.js의 VERSION(pricecompare-vN)과 같이 올릴 것 */
 document.getElementById('ver').textContent=APP_VER;
 const FAV_KEY='pc.favs.v1', SHOP_KEY='pc.shop.v1', CHECK_KEY='pc.check.v1', PIN_KEY='pc.pins.v1', GOT_KEY='pc.got.v1';
 let checks=new Set(), pins={}, got=new Set();
